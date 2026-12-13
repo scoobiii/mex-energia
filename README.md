@@ -12,3 +12,11 @@ FEL-1 → validação de combustível e fornecedor → engenharia e licenciament
 
 ## Finanças
 CAPEX/OPEX, combustível, eficiência, disponibilidade, emissões, seguros, impostos e receita devem ser suportados por dados de engenharia, cotações e contratos. Cenários preliminares não são garantias.
+
+## Gestão da unidade — MEX Workforce
+
+- [Landing page de gestão](./docs/management/index.html)
+- [Charter, autonomia e limites](./docs/management/TEAM-CHARTER.md)
+- [Metas e scorecard](./docs/management/UNIT-GOALS.md)
+
+As personas são agentes digitais fictícios. Metas são propostas; indicadores sem evidência permanecem UNVERIFIED. Aprovações de alto impacto permanecem humanas.
