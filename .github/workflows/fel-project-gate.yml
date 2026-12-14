@@ -1,0 +1,39 @@
+name: FEL project gate (> USD 100MM)
+on:
+  pull_request:
+    paths:
+      - 'project/fel/**'
+      - 'tools/fel-verifier/**'
+      - '.github/workflows/fel-project-gate.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'project/fel/**'
+      - 'tools/fel-verifier/**'
+      - '.github/workflows/fel-project-gate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fel-100m-gate:
+    name: Build and run FEL verifier
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.23.x'
+          cache: false
+      - name: Build standalone verifier
+        run: |
+          mkdir -p .artifacts
+          go build -trimpath -ldflags="-s -w" -o .artifacts/fel-verifier ./tools/fel-verifier/main.go
+      - name: Verify material project
+        shell: bash
+        run: |
+          if [ ! -f project/fel/project.json ]; then
+            echo "NOT_APPLICABLE: no project/fel/project.json manifest in this repository."
+            exit 0
+          fi
+          ./.artifacts/fel-verifier project/fel/project.json
