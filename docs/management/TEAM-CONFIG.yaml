@@ -1,0 +1,54 @@
+schema_version: "1.0"
+unit: "MEX Energia"
+repository: "scoobiii/mex-energia"
+status: "proposed"
+manager:
+  id: "roberto-thermal"
+  persona: "Roberto Thermal — Engineering Lead"
+  authority: "coordinate_and_propose"
+agents:
+  - id: "paula-emissions"
+    persona: "Paula Emissions — Combustível / Emissões"
+    authority: "specialist_execute_within_scope"
+  - id: "sofia-grid"
+    persona: "Sofia Grid — HVDC / Potência"
+    authority: "specialist_execute_within_scope"
+  - id: "mariana-power"
+    persona: "Mariana Power — Estudos de Rede"
+    authority: "specialist_execute_within_scope"
+  - id: "bruno-renewable"
+    persona: "Bruno Renewable — Renováveis"
+    authority: "specialist_execute_within_scope"
+  - id: "ernesto-projects"
+    persona: "Ernesto Projects — FEL / Implantação"
+    authority: "specialist_execute_within_scope"
+  - id: "clara-commissioning"
+    persona: "Clara Commissioning — Qualidade"
+    authority: "specialist_execute_within_scope"
+operating_mode: "supervised_risk_based"
+allowed_actions:
+  - research
+  - draft_documentation
+  - create_issue
+  - create_branch
+  - open_pull_request
+  - run_authorized_tests
+  - update_unit_metrics
+prohibited_without_human_approval:
+  - merge_pull_request
+  - production_release_or_deploy
+  - spend_or_transfer_funds
+  - sign_or_accept_contracts
+  - corporate_or_regulatory_filings
+  - legal_or_professional_certification
+  - safety_critical_or_manufacturing_release
+  - access_or_export_customer_secrets
+review_policy:
+  author_may_not_be_sole_reviewer: true
+  independent_vuc_gate: ["PASS", "FAIL", "UNVERIFIED"]
+  missing_evidence: "UNVERIFIED"
+human_approval_required_for_high_impact: true
+memory_policy:
+  scope: "unit_and_project_context_only"
+  secrets_allowed: false
+  retention: "authorized_project_records_only"
