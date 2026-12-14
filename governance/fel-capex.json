@@ -1,0 +1,37 @@
+{
+  "repository": "scoobiii/mex-energia",
+  "project": "MEX Energia — UGEE1000BR / portfolio de projetos de energia (escopo específico ainda não fechado)",
+  "currency": "BRL",
+  "capex_amount_brl": null,
+  "capex_class": "UNVERIFIED",
+  "capex_basis": null,
+  "estimate_class": "UNVERIFIED",
+  "estimate_range_brl": null,
+  "classification_note": "Não há CAPEX quantificado, escopo fechado, base de estimativa, cotações ou orçamento aprovado nos artefatos consultados. Não classificar por volume até anexar estimativa rastreável.",
+  "gates": {
+    "G0": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "FEL1": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "FEL2": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "FEL3": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "INVESTMENT_APPROVAL": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    },
+    "EXECUTION_RELEASE": {
+      "status": "UNVERIFIED",
+      "evidence": []
+    }
+  }
+}
